@@ -1,0 +1,27 @@
+# Credenciais — NUNCA commitar
+.env
+*.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Logs
+*.log
+scanner.log
+
+# PM2
+ecosystem.config.js
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
